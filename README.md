@@ -1,35 +1,33 @@
-# 👋 Hi, I'm Jay Mark Calaor
+# Jay Mark Calaor
 
-## 💻 Profession / Current Role
-I'm a **Property Management Operations Coordinator** who builds the software that runs the operation. With experience supporting **800+ rental units**, I pair hands-on PM expertise with **AI workflow automation**. **Claude certified (10 Anthropic certifications).**
+Property management operations coordinator. I run leasing, maintenance and reporting for PM teams in the US and Canada, and I build the internal tools those teams run on.
 
----
+Most of my work starts the same way. Find the thing someone redoes by hand every week, and turn it into something that runs itself.
 
-## 🚀 Skills & Technologies
-- **Property & Ops:** AppFolio, Buildium, DoorLoop, Yardi, RingCentral, Tenant Turner, Rently
-- **AI & Automation:** Claude, ChatGPT, Codex, Gemini, Zapier, Make
-- **Build:** TypeScript, React, SvelteKit, Astro, Tailwind CSS, Node.js, Cloudflare
+## What I actually do
 
----
+Day to day I coordinate operations for property management companies: leasing pipelines from first inquiry to move-in, maintenance and vendor scheduling, and the owner and tenant reporting that sits on top of both. I have supported 1,300+ units in total.
 
-## 📂 Featured Projects
-- **[Tomado](https://gotomado.com)** → A workflow-automation SaaS that puts repetitive operations on autopilot.
-- **[Gateway Web Design](https://gateway-web-design.com)** → Property management websites and landing pages that turn traffic into applications.
-- **[Portfolio](https://property-management-coordinator.pages.dev)** → Case studies and the full rundown of my work.
+The software side grew out of that. Every time a spreadsheet stopped holding up, I built the thing that replaced it: work order systems, availability and sales reporting, tenant portals, lease generation, utility tracking. Usually Cloudflare Workers and Pages with D1 behind them, plus a lot of Apps Script when the data already lives in Google Sheets.
 
----
+## Tools I work in
 
-## 📝 About Me
-I like **building systems that actually save people hours**, whether that's automating leasing and maintenance, wiring up AI assistants, or shipping a clean website. My approach is simple: **find the repetitive work, automate it, and make the operation run on autopilot**.
+**Property and ops:** AppFolio, Rent Manager, Hospitable, Buildium, DoorLoop, Yardi, RingCentral, Tenant Turner, Rently
 
----
+**AI and automation:** Claude, ChatGPT, Gemini, Codex, Zapier, Make
 
-## 🌐 Connect With Me
+**Build:** TypeScript, React, SvelteKit, Astro, Tailwind CSS, Node.js, Cloudflare Workers, Pages and D1
+
+## Projects
+
+- [Tomado](https://gotomado.com), a workflow automation platform for property operations.
+- [Gateway Web Design](https://gateway-web-design.com), property management websites and landing pages.
+- [Portfolio](https://property-management-coordinator.pages.dev), case studies and the longer version of all this.
+
+Claude certified, with 10 Anthropic certifications.
+
+## Get in touch
+
 - [Portfolio](https://property-management-coordinator.pages.dev)
+- [LinkedIn](https://www.linkedin.com/in/jaymarkcalaor)
 - [Email](mailto:jaymarkcalaor80@gmail.com)
-
----
-
-## 🎯 Fun Facts
-- I'm the founder of **Tomado**, my own workflow-automation platform.
-- Outside of work I'm usually **shipping a new website or automation, or testing the latest AI tools**.
